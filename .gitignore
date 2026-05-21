@@ -1,0 +1,7 @@
+__pycache__/ 
+*.pyc 
+venv/ 
+*.pth 
+*.pt 
+chest_xray/ 
+weights/ 
